@@ -34,5 +34,8 @@ function detectAI(text) {
   if (counter >= 3) {
     return 'AI';
   }
-  return text;
+
+  // words are separated by a single space and only consist of letters
+  // return text;
+  return 'Human';
 }
