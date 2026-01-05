@@ -11,7 +11,27 @@
 
 function detectAI(text) {
   console.log(text);
-  if (text.matchAll(/-/).length >= 2) {
+  // contains 2 or more dashes
+  if (text.split('-').length - 1 >= 2) {
+    return 'AI';
+  }
+
+  // contains two or more sets of parenthesis
+  if (text.split(/\(/g).length - 1 >= 2 && text.split(/\)/g).length - 1 >= 2) {
+    return 'AI';
+  }
+
+  // contains three of more words with 7 or more letters
+  const arr = text.split(' ');
+  console.log(arr);
+  let counter = 0;
+  for (const word of arr) {
+    if (word.length >= 7) {
+      counter++;
+    }
+  }
+  console.log(counter);
+  if (counter >= 3) {
     return 'AI';
   }
   return text;
