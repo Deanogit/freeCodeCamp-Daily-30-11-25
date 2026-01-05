@@ -10,5 +10,9 @@
 // If the given sentence meets any of the rules above, return "AI", otherwise, return "Human".
 
 function detectAI(text) {
+  console.log(text);
+  if (text.matchAll(/-/).length >= 2) {
+    return 'AI';
+  }
   return text;
 }
