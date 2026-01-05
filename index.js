@@ -12,7 +12,12 @@
 function detectAI(text) {
   console.log(text);
   // contains 2 or more dashes
-  if (text.split('-').length - 1 >= 2) {
+
+  // clean text
+  const clean = text.replace(/[a-zA-Z ]/g, '');
+
+  // contains 2 or more dashes
+  if (clean.split('-').length - 1 >= 2) {
     return 'AI';
   }
 
