@@ -8,3 +8,7 @@
 // It contains three or more words with 7 or more letters.
 // Words are separated by a single space and only consist of letters (A-Z). Don't include punctuation or other non-letters as part of a word.
 // If the given sentence meets any of the rules above, return "AI", otherwise, return "Human".
+
+function detectAI(text) {
+  return text;
+}
